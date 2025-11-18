@@ -17,7 +17,7 @@ app.use(express.urlencoded({extended: true}));
 app.use(morgan("dev", {
     skip: () => isTest()
 }))
-app.get("/health", (req, res) => {
+app.get("/health", (_req, res) => {
     res.json({time: Date.now(), service: "Habit API"});
 });
 

@@ -6,7 +6,7 @@ const router = Router();
 const createHabitSchema = z.object({
     name: z.string()
 });
-router.get("/", (req, res) => {
+router.get("/", (_req, res) => {
     res.json({message: "habits"});
 });
 
@@ -14,15 +14,15 @@ router.get("/:id", (req,res) => {
     res.json({message: `habit ${req.params.id} retrieved`});
 });
 
-router.post("/", validateBody(createHabitSchema), (req, res) => {
+router.post("/", validateBody(createHabitSchema), (_req, res) => {
     res.json({message: "habit created"}).status(201);
 });
 
-router.delete("/:id", (req, res) => {
+router.delete("/:id", (_req, res) => {
     res.json({message: "habit deleted"});
 });
 
-router.post("/:id/compelete", (req, res) => {
+router.post("/:id/compelete", (_req, res) => {
     res.json({message: "habit completed"}).status(201);
 });
 

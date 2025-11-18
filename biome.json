@@ -1,0 +1,12 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.3.6/schema.json",
+  "formatter": {
+    "includes": ["**", "!test/**"]
+  },
+  "linter": {
+    "includes": ["**", "!test/**"]
+  },
+    "files": {
+    "includes": ["src/**/*.ts", "*.json", "test/**/*.ts", "!**/*.min.js"]
+  }
+}
